@@ -1,8 +1,10 @@
 # Sentinel — Dependency Graph & Blast-Radius Analyzer
 
+**Static Code Intelligence · AST Dependency Graph · Blast-Radius Impact Analysis · Git Diff Audit · Claude Code / Cursor / Codex Skill**
+
 **[Live Web Demo](https://sentinel-teal-two.vercel.app/)**
 
-Sentinel scans Python, JavaScript, and TypeScript codebases using pure-Python AST parsing (standard library only, zero external database or API keys) to map internal imports, trace how a change ripples upstream (**blast radius**), and export a self-contained single-file interactive HTML graph. It also ships a Claude Code skill in [`.claude/skills/sentinel/SKILL.md`](.claude/skills/sentinel/SKILL.md).
+Sentinel scans Python, JavaScript, and TypeScript codebases using pure-Python AST parsing (standard library only, zero external database or API keys) to map internal imports, trace how a change ripples upstream (**blast radius**), and export a self-contained single-file interactive HTML graph. It also ships a coding-agent skill for Claude Code, Cursor, and Codex in [`.claude/skills/sentinel/SKILL.md`](.claude/skills/sentinel/SKILL.md).
 
 ![Sentinel interactive dependency graph and blast-radius preview](docs/sentinel_preview.png)
 
